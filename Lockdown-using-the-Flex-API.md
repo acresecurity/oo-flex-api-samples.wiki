@@ -21,7 +21,12 @@ minutes).
 When using the Time of Day option, the mode will not necessarily end at the exact hour/minute you specify. Instead, it will last for a fixed number of whole minutes that is closest to the time specified. For example, if a door override mode was scheduled to end at 1:00:00 p.m., and it was 12:30:30 p.m. when the override was executed, the mode would end at 1:00:30 p.m.
 
 ## Flex API
-C# Excerpt from FusionX
+
+### C# Sample
+* [OverrideDoorModeCommand](https://github.com/acresecurity/oo-flex-api-samples/blob/master/Source/src/Flex.Cli/Cli/Hardware/OverrideDoorModeCommand.cs)
+* [CancelOverrideModeCommand](https://github.com/acresecurity/oo-flex-api-samples/blob/master/Source/src/Flex.Cli/Cli/Hardware/CancelOverrideModeCommand.cs)
+
+### C# Excerpt from FusionX
 ```csharp
     private int _minutes = 1;
 
@@ -132,6 +137,11 @@ Direct commands can be used to link various commands together so that multiple i
 ## Flex API
 To execute a direct command, you must first know the GUID-based unique key of the direct command. 
 
+### C# Sample
+* [Retrieve Direct Commands](https://github.com/acresecurity/oo-flex-api-samples/blob/master/Source/src/Flex.Cli/Cli/Hardware/DisplayDirectCommandsCommand.cs)
+* [Execute Direct Command](https://github.com/acresecurity/oo-flex-api-samples/blob/master/Source/src/Flex.Cli/Cli/Hardware/ExecuteDirectCommandsCommand.cs)
+
+### Curl Example
 Curl example to retrieve direct commands (bearer token is required and not included in this example)
 ``` PowerShell
 curl -X GET "{URL}/api/v2/hardware/directcommands" -H "accept: application/json"
