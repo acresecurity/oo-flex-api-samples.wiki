@@ -66,6 +66,8 @@ Each project has its own appsettings.json file that will need to be supplied wit
 }
 ```
 
+```
 curl -v -X POST https://flex.ooaccess.com/identity/connect/token   -d "client_id=SampleTest&client_secret=MysampleSecret&grant_type=client_credentials" 
+```
 
 Have fun!
