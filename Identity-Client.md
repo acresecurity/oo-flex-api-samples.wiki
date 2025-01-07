@@ -6,7 +6,7 @@ You will need a client ID and client secret in order to get started using the sa
 
 You can create your own Identity client by going to your Identity server, or by using the supplied test site here.
 
-[Identity Server Client Configuration](https://flextest.ooaccess.net/identity/Configuration/Clients)
+[Identity Server Client Configuration](https://flex.ooaccess.com/identity/Configuration/Clients)
 
 To begin, press the **ADD CLIENT** button in the top left.
 
