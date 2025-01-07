@@ -9,6 +9,7 @@ You can create your own Identity client by going to your Identity server, or by 
 [Identity Server Client Configuration](https://flex.ooaccess.com/identity/Configuration/Clients)
 
 To begin, press the **ADD CLIENT** button in the top left.
+
 **If ADD CLIENT is missing, your DNAFusion is not licensed for the Flex API. Contact your RSM or Inside Sales.
 
 ![image](https://github.com/acresecurity/oo-flex-api-samples/assets/2382302/7ab6e1f9-fa7f-4289-b52f-746b2ca0ced5)
