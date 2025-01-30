@@ -1,0 +1,58 @@
+Flex API Resources Summary
+
+Here are the key resources for working with the Flex API:
+
+
+Public Test Site (login: admin/admin):
+
+Fusion X UI: Explore and test the Flex API via a user interface.
+
+* https://flex.ooaccess.com/
+
+* Identity Client: Used for identity management.
+
+*  https://flex.ooaccess.com/identity  
+
+* API Explorer/Swagger: Explore available Flex API endpoints.
+
+* https://flex.ooaccess.com/apiexplorer
+
+Latest API Version:
+
+* Download the latest version of the Flex API (v2.5.259). This may require updating DNAFusion for compatibility.
+
+* https://ooaws.ooaccess.com/Installs/Flex/2.5.259/Flex%20v2.5.259%20Install.exe
+
+Identity Client Setup:
+
+* Detailed instructions on setting up the Identity Client for Flex API.
+
+* https://bitbucket.org/ooaccess/flex-api-samples/wiki/Identity%20Client  
+
+Fusion X User Manual:
+
+* Includes information on OAuth setup starting on page 27.
+
+* https://oodata.s3.us-east-2.amazonaws.com/Installs/SMS/Training+Technical+Support/HubSpot+Download+Files/Manuals/Flex+V2+FusionX+Guide+v+1.5.pdf
+
+*Depending on what version of DNAFusion and SQL is installed, they may have to be upgraded for Flex.
+
+ 
+
+Examples of Custom Flex API Instances
+
+If you have your own instance of the Flex API running, here are some example URLs for interacting with the API. Replace SERVERURL with the base URL of your custom API instance.
+
+Fusion X UI:
+
+* https://serverurl/
+
+Identity Client:
+
+* https://serverurl/identity
+
+API Explorer/Swagger:
+
+* https://serverurl/apiexplorer
+
+These examples assume that the SERVERURL you are using hosts the same resources as the public Flex instance. Make sure to adjust your settings or paths based on your specific deployment configuration.
