@@ -15,7 +15,7 @@ Settings Json
 
 ```
 { 
-    "urls": "[http://10.0.231.139:80](http://10.0.231.139/)", 
+    "urls": "http://10.0.231.139:80", 
     "ConnectionStrings": { 
         "DefaultConnection": "Data Source=VM-ENG-SQLSVR20\\MSSQL2019;Initial Catalog=DNAFusion;Integrated Security=true;MultipleActiveResultSets=true;Encrypt=false;Trust Server Certificate=true;Trusted_Connection=True;" 
     }, 
