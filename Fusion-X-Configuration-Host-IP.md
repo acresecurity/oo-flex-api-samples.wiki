@@ -15,16 +15,16 @@ C:\Users\Public\Documents\Open Options, Inc\Flex\settings.json
 
 ```
 { 
-    "urls": "http://10.0.231.139:80", 
+    "urls": "http://HOSTIP:80", 
     "ConnectionStrings": { 
-        "DefaultConnection": "Data Source=VM-ENG-SQLSVR20\\MSSQL2019;Initial Catalog=DNAFusion;Integrated Security=true;MultipleActiveResultSets=true;Encrypt=false;Trust Server Certificate=true;Trusted_Connection=True;" 
+         "DefaultConnection": "Data Source=SERVERNAME\\SQLINSTANCE;Initial Catalog=SQLDATABASE;Integrated Security=true;MultipleActiveResultSets=true;Encrypt=false;Trust Server Certificate=true;Trusted_Connection=True;" 
     }, 
     "mqtt": { 
         "Transport": "Tcp", 
         "Host": "localhost" 
     }, 
     "authority": { 
-        "url": "http://10.0.231.139/identity" 
+        "url": "http://HOSTIP/identity" 
     }, 
     "SmartInspect": { 
         "Level": "Debug", 
