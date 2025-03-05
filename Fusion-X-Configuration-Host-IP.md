@@ -1,12 +1,12 @@
-Flex IP 
+
 
  
 
  
 
- 
+<h2>Settings Json  </h2>
+C:\Users\Public\Documents\Open Options, Inc\Flex\settings.json
 
-Settings Json 
 
  
 ![image](https://github.com/user-attachments/assets/aa3b3599-6eec-46fa-aa6a-f176f68e464f)
