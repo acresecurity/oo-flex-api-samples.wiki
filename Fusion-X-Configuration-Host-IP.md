@@ -13,7 +13,7 @@ Settings Json
 
 
 
-
+```
 { 
 
     "urls": "[http://10.0.231.139:80](http://10.0.231.139/)", 
@@ -88,7 +88,7 @@ Settings Json
 
 } 
 
-
+```
 
 Identity Settings Json 
 
@@ -96,8 +96,7 @@ Identity Settings Json
 ![image](https://github.com/user-attachments/assets/b7289523-2b47-4690-b01e-e8136f7ef9c9)
 
 
- 
-
+```
 { 
 
     "SmartInspect": { 
@@ -127,6 +126,6 @@ Identity Settings Json
     "RedirectUris": [ ] 
 
 }
-
+```
 
 
