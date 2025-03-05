@@ -21,7 +21,9 @@
 
 ![image](https://github.com/user-attachments/assets/9df695f2-165b-4bb5-b59c-6b0defdbf1ac)
 
-Settings json
+
+<h2>Settings Json  </h2>
+C:\Users\Public\Documents\Open Options, Inc\Flex\settings.json
 
 ![image](https://github.com/user-attachments/assets/fa65f05e-df4a-42dd-aa09-5a87ccf3c142)
 
@@ -67,8 +69,9 @@ Settings json
     }
 }
 ```
+<h2>Identity Settings Json </h2>
 
-Identity json
+C:\Users\Public\Documents\Open Options, Inc\Flex\identity.settings.json
 
 ![image](https://github.com/user-attachments/assets/d304ab99-773c-4729-abd2-42b9c2228e0a)
 
