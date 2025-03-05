@@ -53,9 +53,9 @@ C:\Users\Public\Documents\Open Options, Inc\Flex\settings.json
 } 
 
 ```
+<h2>Identity Settings Json </h2>
 
-Identity Settings Json 
-
+C:\Users\Public\Documents\Open Options, Inc\Flex\identity.settings.json
  
 ![image](https://github.com/user-attachments/assets/b7289523-2b47-4690-b01e-e8136f7ef9c9)
 
