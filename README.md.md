@@ -27,7 +27,7 @@ Identity Client Setup:
 
 * Detailed instructions on setting up the Identity Client for Flex API.
 
-* https://bitbucket.org/ooaccess/flex-api-samples/wiki/Identity%20Client  
+* https://github.com/acresecurity/oo-flex-api-samples/wiki/Identity-Client  
 
 Fusion X User Manual:
 
