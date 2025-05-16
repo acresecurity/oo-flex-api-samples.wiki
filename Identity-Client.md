@@ -28,6 +28,10 @@ Next, in the Basics tab, select all of the available scopes.
 
 ![image](https://github.com/acresecurity/oo-flex-api-samples/assets/2382302/2e0a4db8-0676-403c-a768-b5bfd3480b59)
 
+***Note Depending on Authorization Type you may need to select 1 or both of these
+
+![image](https://github.com/user-attachments/assets/6d9d6632-9289-4a46-b29f-6d9dd92e10be)
+
 
 ## Localhost Redirect URL Validation
 
