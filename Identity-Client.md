@@ -47,7 +47,7 @@ Pressing the **MANAGE CLIENT SECRETS** button will bring you to another page whe
 
 ![image](https://github.com/acresecurity/oo-flex-api-samples/assets/2382302/c5dea392-3ebf-418a-ac27-abe004ea8877)
 
-## App Settings
+## Visual Studio/VSCode App Settings
 Each project has its own appsettings.json file that will need to be supplied with your new information.
 
 ```json
@@ -71,13 +71,17 @@ Each project has its own appsettings.json file that will need to be supplied wit
   }
 }
 ```
-Example CURL command using client credentials to retrieve bearer token.
 
 
+## CURL Example 
 
-*** CURL requires client_credentials scope
+Example CURL command using client credentials to retrieve a bearer token.
+
+
 ```
 curl -v -X POST https://flex.ooaccess.com/identity/connect/token   -d "client_id=SampleTest&client_secret=MysampleSecret&grant_type=client_credentials" 
 ```
+*** CURL requires client_credentials scope
+
 
 Have fun!
