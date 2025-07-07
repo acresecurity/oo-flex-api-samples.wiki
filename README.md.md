@@ -2,26 +2,17 @@ Flex API Resources Summary
 
 Here are the key resources for working with the Flex API:
 
-
 Public Test Site:
 
-Fusion X UI: 
+* Explore and test the Flex API via a user interface: (U: admin / P: admin) - https://flex.ooaccess.com/
 
-** Explore and test the Flex API via a user interface: (U: admin / P: admin)
+* Identity Client: Used for identity management -  https://flex.ooaccess.com/identity  
 
-* https://flex.ooaccess.com/
-
-* Identity Client: Used for identity management.
-
-*  https://flex.ooaccess.com/identity  
-
-* API Explorer/Swagger: Explore available Flex API endpoints.
-
-* https://flex.ooaccess.com/apiexplorer
+* API Explorer/Swagger: Explore available Flex API endpoints - https://flex.ooaccess.com/apiexplorer
 
 Latest API Version:
 
-* Download the latest version of the Flex API (v2.5.259). This will require updating DNAFusion for compatibility, if not already on latest release of DNAFusion.
+* Download the latest version of the Flex API (v2.5.259). This will require updating DNAFusion for compatibility, if not already on the latest release of DNAFusion.
 
 * https://ooaws.ooaccess.com/Installs/Flex/2.5.259/Flex%20v2.5.259%20Install.exe
 
