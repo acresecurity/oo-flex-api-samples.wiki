@@ -10,23 +10,18 @@ Public Test Site:
 
 * API Explorer/Swagger: Explore available Flex API endpoints - https://flex.ooaccess.com/apiexplorer
 
-Latest API Version:
+Latest API Version - https://ooaws.ooaccess.com/Installs/Flex/2.5.259/Flex%20v2.5.259%20Install.exe
 
 * Download the latest version of the Flex API (v2.5.259). This will require updating DNAFusion for compatibility, if not already on the latest release of DNAFusion.
 
-* https://ooaws.ooaccess.com/Installs/Flex/2.5.259/Flex%20v2.5.259%20Install.exe
 
 Identity Client Setup:
 
-* Detailed instructions on setting up the Identity Client for Flex API.
-
-* https://github.com/acresecurity/oo-flex-api-samples/wiki/Identity-Client  
+* Detailed instructions on setting up the Identity Client for Flex API - https://github.com/acresecurity/oo-flex-api-samples/wiki/Identity-Client  
 
 Fusion X User Manual:
 
-* Includes information on OAuth setup starting on page 27.
-
-* https://oodata.s3.us-east-2.amazonaws.com/Installs/SMS/Training+Technical+Support/HubSpot+Download+Files/Manuals/Flex+V2+FusionX+Guide+v+1.5.pdf
+* Includes information on OAuth setup starting on page 27 - https://oodata.s3.us-east-2.amazonaws.com/Installs/SMS/Training+Technical+Support/HubSpot+Download+Files/Manuals/Flex+V2+FusionX+Guide+v+1.5.pdf
 
 *Depending on what version of DNAFusion and SQL is installed, they may have to be upgraded for Flex.
 
