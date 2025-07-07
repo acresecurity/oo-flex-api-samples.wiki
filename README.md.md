@@ -5,7 +5,9 @@ Here are the key resources for working with the Flex API:
 
 Public Test Site:
 
-Fusion X UI: Explore and test the Flex API via a user interface: (U: admin / P: admin)
+Fusion X UI: 
+
+** Explore and test the Flex API via a user interface: (U: admin / P: admin)
 
 * https://flex.ooaccess.com/
 
