@@ -19,7 +19,7 @@ Fusion X UI: Explore and test the Flex API via a user interface: (U: admin / P: 
 
 Latest API Version:
 
-* Download the latest version of the Flex API (v2.5.259). This may require updating DNAFusion for compatibility.
+* Download the latest version of the Flex API (v2.5.259). This will require updating DNAFusion for compatibility, if not already on latest release of DNAFusion.
 
 * https://ooaws.ooaccess.com/Installs/Flex/2.5.259/Flex%20v2.5.259%20Install.exe
 
