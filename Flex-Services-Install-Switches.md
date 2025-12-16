@@ -8,19 +8,19 @@
 <hr data-start="264" data-end="267">
 <h2 data-start="269" data-end="295">Installation Parameters</h2>
 <table>
-<tr><td>-- | --</td></tr>
--username | The username to run the service
--password | The password for the specified username
--instance | Instance name if registering the service multiple times
--autostart | Service starts automatically (default)
--disabled | Service is installed but set to Disabled
--manual | Service is installed with Manual start
--delayed | Service starts automatically with Delayed Start
--localsystem | Run service under the Local System account
--localservice | Run service under the Local Service account
--networkservice | Run service under the Network Service account
--interactive | Prompts user for service credentials during installation
--sudo | Prompts for UAC elevation (Vista / Windows 7 / 2008+)
+<tr><td>-- </td><td> --</td></tr>
+<tr><td>-username</td><td>The username to run the service</td></tr>
+<tr><td>-password </td><td>The password for the specified username</td></tr>
+<tr><td>-instance </td><td>Instance name if registering the service multiple times</td></tr>
+<tr><td>-autostart </td><td>Service starts automatically (default)</td></tr>
+<tr><td>-disabled </td><td>Service is installed but set to Disabled</td></tr>
+<tr><td>-manual </td><td>Service is installed with Manual start</td></tr>
+<tr><td>-delayed </td><td>Service starts automatically with Delayed Start</td></tr>
+<tr><td>-localsystem </td><td>Run service under the Local System account</td></tr>
+<tr><td>-localservice </td><td>Run service under the Local Service account</td></tr>
+<tr><td>-networkservice </td><td>Run service under the Network Service account</td></tr>
+<tr><td>-interactive </td><td>Prompts user for service credentials during installation</td></tr>
+<tr><td>-sudo </td><td>Prompts for UAC elevation (Vista / Windows 7 / 2008+)</td></tr>
 </table>
 
 
