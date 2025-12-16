@@ -7,21 +7,27 @@
 <p data-start="241" data-end="262">Installs the service.</p>
 <hr data-start="264" data-end="267">
 <h2 data-start="269" data-end="295">Installation Parameters</h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 Parameter | Description
 -- | --
 -username | The username to run the service
 -password | The password for the specified username
--instance | An instance name if registering the service multiple times
--autostart | The service should start automatically (default)
--disabled | The service should be set to disabled
--manual | The service should be started manually
--delayed | The service should start automatically (delayed)
--localsystem | Run the service with the Local System account
--localservice | Run the service with the Local Service account
--networkservice | Run the service with Network Service permissions
--interactive | Prompt the user at installation time for service credentials
--sudo | Prompts for UAC if running on Vista / Windows 7 / Windows Server 2008
+-instance | Instance name if registering the service multiple times
+-autostart | Service starts automatically (default)
+-disabled | Service is installed but set to Disabled
+-manual | Service is installed with Manual start
+-delayed | Service starts automatically with Delayed Start
+-localsystem | Run service under the Local System account
+-localservice | Run service under the Local Service account
+-networkservice | Run service under the Network Service account
+-interactive | Prompts user for service credentials during installation
+-sudo | Prompts for UAC elevation (Vista / Windows 7 / 2008+)
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 </div></div><!--EndFragment-->
 </body>
