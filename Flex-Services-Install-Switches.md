@@ -15,18 +15,18 @@
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
 Parameter | Description
 -- | --
--username | The username to run the service
--password | The password for the specified username
--instance | An instance name if registering the service multiple times
--autostart | The service should start automatically (default)
--disabled | The service should be set to disabled
--manual | The service should be started manually
--delayed | The service should start automatically (delayed)
--localsystem | Run the service with the Local System account
--localservice | Run the service with the Local Service account
--networkservice | Run the service with the Network Service account
--interactive | Prompts the user at installation for service credentials
--sudo | Prompts for UAC if running on Vista / Windows 7 / 2008
+* -username | The username to run the service
+* -password | The password for the specified username
+* -instance | An instance name if registering the service multiple times
+* -autostart | The service should start automatically (default)
+* -disabled | The service should be set to disabled
+* -manual | The service should be started manually
+* -delayed | The service should start automatically (delayed)
+* -localsystem | Run the service with the Local System account
+* -localservice | Run the service with the Local Service account
+* -networkservice | Run the service with the Network Service account
+* -interactive | Prompts the user at installation for service credentials
+* -sudo | Prompts for UAC if running on Vista / Windows 7 / 2008
 
 </div></div><!--EndFragment-->
 </body>
