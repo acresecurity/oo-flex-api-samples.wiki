@@ -7,11 +7,8 @@
 <p data-start="241" data-end="262">Installs the service.</p>
 <hr data-start="264" data-end="267">
 <h2 data-start="269" data-end="295">Installation Parameters</h2>
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Parameter | Description
--- | --
+<table>
+<tr><td>-- | --</td></tr>
 -username | The username to run the service
 -password | The password for the specified username
 -instance | Instance name if registering the service multiple times
@@ -24,10 +21,8 @@ Parameter | Description
 -networkservice | Run service under the Network Service account
 -interactive | Prompts user for service credentials during installation
 -sudo | Prompts for UAC elevation (Vista / Windows 7 / 2008+)
+</table>
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 </div></div><!--EndFragment-->
 </body>
