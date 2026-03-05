@@ -45,7 +45,7 @@ C:\Users\Public\Documents\Open Options, Inc\Flex\settings.json
     },
     "authority": {
         "url": "https://CLOUDFLAREURL/identity",
-      "uris":"http://HOSTIP",
+      "urls":"http://HOSTIP",
       "validateCertificate": "False",
       "dynamic": true
     },
