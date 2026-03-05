@@ -35,7 +35,7 @@ C:\Users\Public\Documents\Open Options, Inc\Flex\settings.json
 
 ```
 {
-    "urls": "http://HOSTIP",
+    "urls": "http://HOSTIP:80",
     "ConnectionStrings": {
         "DefaultConnection": "Data Source=SERVERNAME\\SQLINSTANCE;Initial Catalog=SQLDATABASE;Integrated Security=true;MultipleActiveResultSets=true;Encrypt=false;Trust Server Certificate=true;Trusted_Connection=True;"
     },
@@ -44,7 +44,8 @@ C:\Users\Public\Documents\Open Options, Inc\Flex\settings.json
         "Host": "localhost"
     },
     "authority": {
-        "url": "http://HOSTIP/identity",
+        "url": "https://CLOUDFLAREURL/identity",
+      "uris":"http://HOSTIP",
       "validateCertificate": "False",
       "dynamic": true
     },
