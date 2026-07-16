@@ -15,7 +15,7 @@ Public Test Site:
 
 * API Explorer/Swagger: Explore available Flex API endpoints - https://flex.ooaccess.com/apiexplorer
 
-Latest API Version - https://ooaws.ooaccess.com/Misc/Support+and+Training/downloads/Flex+v2.5.261+Install.exe
+Latest API Version - https://oodata.s3.us-east-2.amazonaws.com/Misc/Support+and+Training/downloads/Flex+v2.6.4+Install.zip
 
 * Download the latest version of the Flex API (v2.5.259). This will require updating DNAFusion for compatibility, if not already on the latest release of DNAFusion.
 
