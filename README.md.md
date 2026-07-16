@@ -17,7 +17,7 @@ Public Test Site:
 
 Latest API Version - https://oodata.s3.us-east-2.amazonaws.com/Misc/Support+and+Training/downloads/Flex+v2.6.4+Install.zip
 
-* Download the latest version of the Flex API (v2.5.259). This will require updating DNAFusion for compatibility, if not already on the latest release of DNAFusion.
+* Download the latest version of the Flex API (v2.6.4). This will require updating DNAFusion for compatibility, if not already on the latest release of DNAFusion.
 
 
 Identity Client Setup:
