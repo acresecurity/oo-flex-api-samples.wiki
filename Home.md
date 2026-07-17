@@ -7,5 +7,7 @@
 * [Fusion X Config Host IP](https://github.com/acresecurity/oo-flex-api-samples/wiki/Fusion-X-Configuration-Host-IP)
 * [Fusion X Config Host IP w CloudFlare](https://github.com/acresecurity/oo-flex-api-samples/wiki/Fusion-X-Configuration-Host-IP-with-Clouldflare)
 
+* [API Rate Limits](https://github.com/acresecurity/oo-flex-api-samples/wiki/API-Rate-Limits)
+
 * [ReadMe](https://github.com/acresecurity/oo-flex-api-samples/wiki/README.md)
 
