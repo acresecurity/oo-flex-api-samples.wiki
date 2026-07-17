@@ -16,3 +16,11 @@ If your application is reaching these thresholds, we recommend reviewing the API
 
 
 These limits are consistent with common industry practices for protecting API performance and ensuring reliable access for all customers.
+
+
+***
+# Health checks
+/health
+* Healthy - Indicates that the health check determined that the component was healthy.
+* Degraded - Indicates that the health check determined that the component was in a degraded state.
+* Unhealthy - Indicates that the health check determined that the component was unhealthy, or an unhandled exception was thrown while executing the health check.
