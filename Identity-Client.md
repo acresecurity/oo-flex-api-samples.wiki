@@ -1,7 +1,5 @@
 You will need a client ID and client secret in order to get started using the sample code. 
 
-[TOC]
-
 ## Flex Identity Client
 
 You can create your own Identity client by going to your Identity server, or by using the supplied test site here.
