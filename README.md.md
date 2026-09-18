@@ -1,7 +1,7 @@
 [DNAFusion Downloads KB](https://acre.my.site.com/knowledgearticles/s/article/x1241)
 
-- [DNAFusion 9.3.0.0](https://ooaws.ooaccess.com/Installs/DNA/v9.3.0.0/CD-DNAv9.3.zip)
-- [Flex V2.6.4](https://oodata.s3.us-east-2.amazonaws.com/Misc/Support+and+Training/downloads/Flex+v2.6.4+Install.zip) 
+- [DNAFusion 9.4.0.0](https://ooaws.ooaccess.com/Installs/DNA/v9.4.0.0/CD-DNAISOv9.4.zip)
+- [Flex V2.6.4](https://oodata.s3.us-east-2.amazonaws.com/Misc/Support+and+Training/downloads/Flex+v2.6.4.1+Install+3.zip) 
 
 Flex API Resources Summary
 
