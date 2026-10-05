@@ -56,4 +56,11 @@ Check Connection string for Flex API Settings.json
 
 <img width="1565" height="246" alt="error1" src="https://github.com/user-attachments/assets/af114ac7-3b6a-4201-99c1-e46838a96c93" />
 
+# Flex retrieving Maximum size of Card Number
+
+<img width="1602" height="435" alt="error2" src="https://github.com/user-attachments/assets/085290b6-dda9-4f52-9888-970ffb24b544" />
+
+
+
+
 
