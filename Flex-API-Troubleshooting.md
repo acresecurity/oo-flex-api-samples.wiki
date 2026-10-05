@@ -46,3 +46,12 @@ Example of successful startup of Identity Service
 If nothing is seen in any of those terminals running at the same time while trying to access the Web UI then the logging may need to be turned up for each service, temporarily and re-run the test. 
 
 Provide screenshots or copy the text from the Relay, Identity and API command windows for review.
+
+
+# Flex API Database Errors
+
+Check Connection string for Flex API Settings.json
+
+<img width="1565" height="246" alt="error1" src="https://github.com/user-attachments/assets/af114ac7-3b6a-4201-99c1-e46838a96c93" />
+
+
