@@ -61,6 +61,20 @@ Check Connection string for Flex API Settings.json
 <img width="1602" height="435" alt="error2" src="https://github.com/user-attachments/assets/085290b6-dda9-4f52-9888-970ffb24b544" />
 
 
+# Flex missing servces
+
+C:\Program Files\Flex\API>OpenOptions.Flex.exe install -username .\??? -password ???
+Or 
+C:\Program Files\Flex\API>OpenOptions.Flex.exe install –localsystem
+Then type is the service account needed.
+
+ 
+<img width="685" height="72" alt="step1" src="https://github.com/user-attachments/assets/2e810fe6-6bea-47dc-b166-c1ac0542313d" />
+
+<img width="148" height="212" alt="step2" src="https://github.com/user-attachments/assets/77581188-bc02-423e-a96f-f96478ce6f4f" />
+
+Do that for each of the services.
+ 
 
 
 
