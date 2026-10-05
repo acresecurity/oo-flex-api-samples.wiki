@@ -52,6 +52,8 @@ Provide screenshots or copy the text from the Relay, Identity and API command wi
 
 Check Connection string for Flex API Settings.json
 
+`Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)`
+
 <img width="1565" height="246" alt="error1" src="https://github.com/user-attachments/assets/af114ac7-3b6a-4201-99c1-e46838a96c93" />
 
 
