@@ -70,7 +70,7 @@ Then type is the service account needed.
 
  
 <img width="685" height="72" alt="step1" src="https://github.com/user-attachments/assets/2e810fe6-6bea-47dc-b166-c1ac0542313d" />
-
+<br>
 <img width="148" height="212" alt="step2" src="https://github.com/user-attachments/assets/77581188-bc02-423e-a96f-f96478ce6f4f" />
 
 Do that for each of the services.
