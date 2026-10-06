@@ -1,3 +1,9 @@
+_** Important **_
+ 
+Before creating an Identity Client, make sure you can log in to the web interface first. This confirms the API is running, is licensed, and has proper permissions for the DNAFUsion database. This requires setting up the bindings and data connection string in the settings.json.
+
+***
+
 You will need a client ID and client secret in order to get started using the sample code. 
 
 ## Flex Identity Client
